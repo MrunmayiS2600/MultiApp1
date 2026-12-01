@@ -4,7 +4,7 @@ Native Android (Kotlin) app that sends to **two CleverTap projects** using two S
 
 | | Parent project (default instance) | Child project (additional instance) |
 |---|---|---|
-| `onUserLogin` | `Identity` = Composite ID, Phone, Email, `customer_simosa_id` = Simosa ID | `Identity` = Composite ID, Phone, Email, `customerid` = Simosa ID |
+| `onUserLogin` | `Identity` = Composite ID, Phone, Email, `customer_simosa_id` = Simosa ID | `Identity` = Composite ID, Phone, Email, `customerId` = Simosa ID |
 | Event | `simosa_<event>` + properties | `<event>` + properties |
 
 ## Setup
