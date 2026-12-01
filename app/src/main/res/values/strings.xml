@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Simosa</string>
+    <string name="brand">Simosa</string>
+    <string name="tagline">CleverTap multi-instance test</string>
+</resources>
